@@ -1,29 +1,43 @@
 LTE
 ---
 
-|Band|MHz|PW|ZC550KL(JP)|memo|
-|-|-|-|-|-|
-|1|2100|x|x|docomo,softbank|
-|3|1800|x|x|docomo,softbank|
-|5|850||x|
-|6|800?||x|
-|8|900|x|x|softbank|
-|9|1700?||x|
-|18|800||x|
-|19|800|x|x|docomo|
-|28|700|x|x|
+|Band|MHz|P10|PW|ZC550KL(JP)|memo|
+|-|-|-|-|-|-|
+|1|2100|x|x|x|Europe,Asia,docomo,softbank|
+|2|1900|x|||North America
+|3|1800|x|x|x|Europe,Asia,docomo,softbank|
+|4|1700|x|||North America
+|5|850|x||x|USA
+|6|800?|||x|
+|7|2600|x|||Canada,Europe,Asia
+|8|900|x|x|x|softbank|
+|9|1700?|x||x|
+|12|700|x|||Canada,USA
+|17|700|x|||Canada,USA
+|18|800||x||au
+|19|800|x|x|x|docomo|
+|20|800|x|Europe
+|25|1900|x|||USA
+|26|850|x|||USA
+|28|700|x|x|x|
+|29|700|x|||USA
+|38|2600|x|||China
+|39|1900|x|||China
+|40|2300|x|||China
+|41|2500|x|||China
 
 WCDMA
 -----
 
-|Band|MHz|PW|ZC550KL(JP)|memo|
-|-|-|-|-|-|
-|1|2100|x|x|docomo,softbank|
-|2|1900||x|
-|5|850||x|
-|6|800|x|x|docomo|
-|8|900|x|x|softbank|
-|19|800||x|
+|Band|MHz|P10|PW|ZC550KL(JP)|memo|
+|-|-|-|-|-|-|
+|1|2100|x|x|x|docomo,softbank|
+|2|1900|x||x|
+|4|1700|x|||
+|5|850|x||x|
+|6|800|x|x|x|docomo|
+|8|900|x|x|x|softbank|
+|19|800|x||x|
 
 References
 ----------
@@ -32,3 +46,4 @@ References
 - https://ja.wikipedia.org/wiki/W-CDMA
 - https://www.inversenet.co.jp/everyphone/pw/spec.html#subNavi
 - https://www.asus.com/jp/Phone/ZenFone-Max-ZC550KL/specifications/
+- https://consumer.huawei.com/jp/phones/p10/specs/
