@@ -41,6 +41,7 @@ WCDMA
 
 References
 ----------
+- https://en.wikipedia.org/wiki/ITU_Region
 - https://en.wikipedia.org/wiki/LTE_frequency_bands
 - https://en.wikipedia.org/wiki/GSM_frequency_bands
 - https://ja.wikipedia.org/wiki/W-CDMA
