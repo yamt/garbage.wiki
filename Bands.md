@@ -1,4 +1,5 @@
 LTE
+---
 
 |Band|MHz|PW|ZC550KL(JP)|memo|
 |-|-|-|-|-|
@@ -13,6 +14,7 @@ LTE
 |28|700|x|x|
 
 WCDMA
+-----
 
 |Band|MHz|PW|ZC550KL(JP)|memo|
 |-|-|-|-|-|
@@ -23,8 +25,10 @@ WCDMA
 |8|900|x|x|softbank|
 |19|800||x|
 
-https://en.wikipedia.org/wiki/LTE_frequency_bands
-https://en.wikipedia.org/wiki/GSM_frequency_bands
-https://ja.wikipedia.org/wiki/W-CDMA
-https://www.inversenet.co.jp/everyphone/pw/spec.html#subNavi
-https://www.asus.com/jp/Phone/ZenFone-Max-ZC550KL/specifications/
+References
+----------
+- https://en.wikipedia.org/wiki/LTE_frequency_bands
+- https://en.wikipedia.org/wiki/GSM_frequency_bands
+- https://ja.wikipedia.org/wiki/W-CDMA
+- https://www.inversenet.co.jp/everyphone/pw/spec.html#subNavi
+- https://www.asus.com/jp/Phone/ZenFone-Max-ZC550KL/specifications/
