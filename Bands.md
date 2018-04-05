@@ -16,7 +16,7 @@ LTE
 |17|700|x|||Canada,USA
 |18|800||x||au
 |19|800|x|x|x|docomo|
-|20|800|x|Europe
+|20|800|x|||Europe
 |25|1900|x|||USA
 |26|850|x|||USA
 |28|700|x|x|x|
