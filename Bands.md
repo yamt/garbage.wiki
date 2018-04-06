@@ -45,6 +45,7 @@ References
 - https://en.wikipedia.org/wiki/LTE_frequency_bands
 - https://en.wikipedia.org/wiki/GSM_frequency_bands
 - https://ja.wikipedia.org/wiki/W-CDMA
+- https://ja.wikipedia.org/wiki/Universal_Mobile_Telecommunications_System
 - https://ja.wikipedia.org/wiki/Personal_Communications_Service
 - https://www.inversenet.co.jp/everyphone/pw/spec.html#subNavi
 - https://www.asus.com/jp/Phone/ZenFone-Max-ZC550KL/specifications/
