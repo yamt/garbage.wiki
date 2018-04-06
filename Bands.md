@@ -32,7 +32,7 @@ WCDMA
 |Band|MHz||P10|PW|ZC550KL(JP)|memo|
 |-|-|-|-|-|-|-|
 |1|2100|IMT 2100|x|x|x|docomo,softbank|
-|2|1900|PCS 1800|x||x|t-mobile,at&t
+|2|1900|PCS 1900|x||x|t-mobile,at&t
 |4|1700|US 1700|x|||t-mobile
 |5|850|US 850|x||x|at&t
 |6|800|Japan 800|x|x|x|docomo|
@@ -45,6 +45,7 @@ References
 - https://en.wikipedia.org/wiki/LTE_frequency_bands
 - https://en.wikipedia.org/wiki/GSM_frequency_bands
 - https://ja.wikipedia.org/wiki/W-CDMA
+- https://ja.wikipedia.org/wiki/Personal_Communications_Service
 - https://www.inversenet.co.jp/everyphone/pw/spec.html#subNavi
 - https://www.asus.com/jp/Phone/ZenFone-Max-ZC550KL/specifications/
 - https://consumer.huawei.com/jp/phones/p10/specs/
