@@ -29,15 +29,15 @@ LTE
 WCDMA
 -----
 
-|Band|MHz|P10|PW|ZC550KL(JP)|memo|
-|-|-|-|-|-|-|
-|1|2100|x|x|x|docomo,softbank|
-|2|1900|x||x|t-mobile,at&t
-|4|1700|x|||t-mobile
-|5|850|x||x|at&t
-|6|800|x|x|x|docomo|
-|8|900|x|x|x|softbank,vodafone|
-|19|800|x||x|docomo(old)
+|Band|MHz||P10|PW|ZC550KL(JP)|memo|
+|-|-|-|-|-|-|-|
+|1|2100|IMT 2100|x|x|x|docomo,softbank|
+|2|1900|PCS 1800|x||x|t-mobile,at&t
+|4|1700|US 1700|x|||t-mobile
+|5|850|US 850|x||x|at&t
+|6|800|Japan 800|x|x|x|docomo|
+|8|900|Europe Japan 900|x|x|x|softbank,vodafone|
+|19|800||x||x|docomo(old)
 
 References
 ----------
