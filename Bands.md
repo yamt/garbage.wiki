@@ -53,3 +53,4 @@ References
 - https://consumer.huawei.com/jp/phones/p9/specs/
 - https://consumer.huawei.com/jp/phones/p10/specs/
 - https://consumer.huawei.com/jp/phones/mate9/specs/
+- https://support.t-mobile.com/docs/DOC-4988
