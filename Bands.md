@@ -5,7 +5,7 @@ LTE
 |-|-|-|-|-|-|-|-|
 |1|2100|x|x|x|x|x|Europe,Asia,docomo,softbank|
 |2|1900|x|x|x|||North America
-|3|1800|x|x|x|x|x|Europe,Asia,docomo,softbank|
+|3|1800|x|x|x|x|x|Europe,Asia,docomo,softbank,China Unicom|
 |4|1700|x|x|x|||North America
 |5|850|x|x|x||x|USA
 |6|800?|||||x|
@@ -21,10 +21,10 @@ LTE
 |26|850|x|x|x|||USA
 |28|700|x|x|x|x|x|
 |29|700|||x|||USA
-|38|2600|x|x|x|||China
-|39|1900||x|x|||China
-|40|2300||x|x|||China
-|41|2500|x||x|||China
+|38|2600|x|x|x|||China,China Mobile
+|39|1900||x|x|||China,China Mobile
+|40|2300||x|x|||China,China Mobile
+|41|2500|x||x|||China,China Unicom,China Mobile
 
 WCDMA
 -----
@@ -54,3 +54,5 @@ References
 - https://consumer.huawei.com/jp/phones/p10/specs/
 - https://consumer.huawei.com/jp/phones/mate9/specs/
 - https://support.t-mobile.com/docs/DOC-4988
+- https://www.frequencycheck.com/carriers/china-unicom-china
+- https://www.frequencycheck.com/carriers/china-mobile-china
